@@ -62,7 +62,7 @@ End-to-end analysis of 10,000 bank customers to identify churn patterns and pred
 - Churn by Country, Age Group, Products, Gender
 - Interactive Country slicer
 
-![Dashboard](bank_churn_dashboard.png)
+![Dashboard](Bank-customer-churn.png)
 
 ---
 
